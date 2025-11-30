@@ -1,0 +1,11 @@
+{
+  "CE101": {
+    "name": "Basics of Civil Engineering",
+    "code": "CE 101",
+    "tags": [
+      "1st Year",
+      "AE"
+    ],
+    "folder": "content/CE101"
+  }
+}

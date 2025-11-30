@@ -1,0 +1,11 @@
+{
+  "intro": { "title": "Introduction", "file": "intro.md" },
+  "syllabus": { "title": "Syllabus", "file": "syllabus.md" },
+  "materials": [
+    { "title": "Unit 1: Building Components", "desc": "Bricks, Cement & Walls", "file": "unit1.md" },
+    { "title": "Unit 2: Surveying", "desc": "GPS & Drones", "file": "unit2.md" }
+  ],
+  "pyqs": [
+    { "title": "End Sem 2024", "desc": "Nov 2024 Paper", "file": "pyq_2024.md" }
+  ]
+}
